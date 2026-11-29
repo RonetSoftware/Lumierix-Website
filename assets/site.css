@@ -1,0 +1,207 @@
+/* Lumierix website. Colours from the app icon: navy and violet, with the projector's warm light. */
+
+:root {
+  color-scheme: dark;
+  --navy: #0c0f2a;
+  --ink: #f4ecdf;
+  --muted: #c3b9c9;
+  --faint: #8f86a0;
+  --warm: #f2c894;
+  --warm-strong: #ffd9a8;
+  --card: rgba(18, 16, 44, 0.62);
+  --line: rgba(242, 200, 148, 0.18);
+  --radius: 22px;
+  --measure: 46rem;
+}
+
+* { box-sizing: border-box; }
+
+html {
+  background: var(--navy);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  color: var(--ink);
+  font: 400 1.0625rem/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto,
+        "Helvetica Neue", Arial, sans-serif;
+  background:
+    linear-gradient(180deg, rgba(8, 9, 28, 0.35) 0%, rgba(8, 9, 28, 0.55) 60%, rgba(8, 9, 28, 0.9) 100%),
+    url("/assets/background.jpg") center / cover no-repeat fixed,
+    var(--navy);
+}
+
+@media (max-width: 800px) {
+  body {
+    background:
+      linear-gradient(180deg, rgba(8, 9, 28, 0.35) 0%, rgba(8, 9, 28, 0.6) 60%, rgba(8, 9, 28, 0.92) 100%),
+      url("/assets/background-small.jpg") 30% center / cover no-repeat,
+      var(--navy);
+  }
+}
+
+a { color: var(--warm); text-underline-offset: 0.18em; }
+a:hover { color: var(--warm-strong); }
+a:focus-visible { outline: 2px solid var(--warm); outline-offset: 3px; border-radius: 6px; }
+
+/* Header */
+
+.site-header {
+  width: 100%;
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  color: var(--ink);
+  text-decoration: none;
+  font-weight: 650;
+  font-size: 1.2rem;
+  letter-spacing: -0.01em;
+}
+.brand:hover { color: var(--ink); }
+.brand img { width: 36px; height: 36px; border-radius: 9px; }
+
+.site-nav { display: flex; gap: 0.25rem; flex-wrap: wrap; }
+.site-nav a {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 0.95rem;
+  padding: 0.4rem 0.8rem;
+  border-radius: 999px;
+}
+.site-nav a:hover { color: var(--ink); background: rgba(255, 255, 255, 0.07); }
+.site-nav a[aria-current="page"] { color: var(--ink); background: rgba(255, 255, 255, 0.1); }
+
+main { flex: 1; width: 100%; }
+
+/* Home: a placeholder until launch */
+
+.hero {
+  min-height: calc(100vh - 11rem);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 3rem 1.5rem 4rem;
+}
+
+.hero-icon {
+  width: 152px;
+  height: 152px;
+  border-radius: 34px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45), 0 0 80px rgba(242, 200, 148, 0.12);
+}
+
+.hero h1 {
+  margin: 1.75rem 0 0.5rem;
+  font-size: clamp(2.6rem, 7vw, 4.25rem);
+  line-height: 1.05;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+.hero .lede {
+  margin: 0;
+  max-width: 34rem;
+  font-size: clamp(1.1rem, 2.4vw, 1.3rem);
+  color: var(--muted);
+}
+
+.badge {
+  display: inline-block;
+  margin-top: 1.75rem;
+  padding: 0.45rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--warm);
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  background: rgba(242, 200, 148, 0.06);
+}
+
+/* Text pages */
+
+.page {
+  max-width: calc(var(--measure) + 3rem);
+  margin: 1.5rem auto 4rem;
+  padding: 0 1.5rem;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: var(--radius);
+  padding: clamp(1.5rem, 4vw, 2.75rem);
+  -webkit-backdrop-filter: blur(18px);
+  backdrop-filter: blur(18px);
+}
+
+.page h1 {
+  margin: 0 0 0.25rem;
+  font-size: clamp(2rem, 5vw, 2.6rem);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.updated { margin: 0 0 2rem; color: var(--faint); font-size: 0.95rem; }
+
+.page h2 {
+  margin: 2.25rem 0 0.5rem;
+  font-size: 1.3rem;
+  letter-spacing: -0.01em;
+  color: var(--warm-strong);
+}
+
+.page h3 { margin: 1.5rem 0 0.35rem; font-size: 1.08rem; }
+
+.page p, .page li { color: var(--ink); }
+.page ul { padding-left: 1.25rem; }
+.page li { margin: 0.35rem 0; }
+.page .note { color: var(--muted); }
+
+.contact {
+  margin: 1.5rem 0 0.5rem;
+  padding: 1.1rem 1.25rem;
+  border-radius: 16px;
+  border: 1px solid var(--line);
+  background: rgba(242, 200, 148, 0.05);
+}
+.contact a { font-weight: 600; font-size: 1.1rem; }
+
+/* Footer */
+
+.site-footer {
+  width: 100%;
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  color: var(--faint);
+  font-size: 0.9rem;
+}
+.site-footer nav { display: flex; gap: 1.25rem; flex-wrap: wrap; }
+.site-footer a { color: var(--faint); text-decoration: none; }
+.site-footer a:hover { color: var(--ink); }
+
+@media (prefers-reduced-transparency: reduce) {
+  .card { background: rgba(18, 16, 44, 0.94); -webkit-backdrop-filter: none; backdrop-filter: none; }
+}

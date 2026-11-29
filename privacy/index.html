@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy · Lumierix</title>
+  <meta name="description" content="How Lumierix handles your information.">
+  <meta name="theme-color" content="#0c0f2a">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="/assets/favicon-64.png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/site.css">
+  <meta property="og:title" content="Privacy Policy · Lumierix">
+  <meta property="og:description" content="How Lumierix handles your information.">
+  <meta property="og:image" content="https://lumierix.net/assets/icon.png">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/"><img src="/assets/icon.png" alt="" width="36" height="36">Lumierix</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="/privacy/" aria-current="page">Privacy</a>
+      <a href="/support/">Support</a>
+      <a href="/terms/">Terms</a>
+    </nav>
+  </header>
+  <main>
+    <article class="page">
+      <div class="card">
+        <h1>Privacy Policy</h1>
+        <p class="updated">Last updated November 28, 2026</p>
+
+        <p>Lumierix is made by Ronet Software LLC (&ldquo;we&rdquo;). This policy covers the Lumierix apps
+        (Apple TV, iPhone, iPad and Mac), the Lumierix Server software, the Lumierix directory service and
+        this website.</p>
+        <p><strong>In short:</strong> Lumierix plays your own media from your own server. We don't run
+        accounts, show ads, or use analytics or tracking. What you watch stays on the server you connect to.</p>
+
+        <h2>The apps</h2>
+        <p>The apps don't send us any personal information. They connect to a Lumierix server that you, or
+        someone you know, runs on their own hardware. Your sign-in, watch history, ratings, playlists and the
+        names of your devices are stored on that server, under the control of its administrator, not with us.
+        App settings are kept on your device.</p>
+        <p>If you choose to share crash reports or app data with Apple, Apple may share them with us in
+        anonymous form, under Apple's privacy policy.</p>
+
+        <h2>Lumierix Server</h2>
+        <p>The server runs on its administrator's own computer. Its libraries, files, users and history stay
+        there. We receive none of it, except what's described under &ldquo;The directory service&rdquo; when
+        the administrator turns on Remote Access or uses a Lumierix Pass.</p>
+
+        <h2>The directory service</h2>
+        <p>The directory (directory.lumierix.net) helps the apps find a server away from home. It never
+        receives video, passwords, sign-in tokens or anything about a server's libraries. When a server uses
+        it, the directory keeps:</p>
+        <ul>
+          <li>the server's ID, a one-way hash of its secret, its name and software version;</li>
+          <li>its public internet addresses and port, and whether it could be reached. A server's address is
+          published in a public DNS name (such as <em>id</em>.servers.lumierix.net) so the apps can find it;</li>
+          <li>short-lived codes for invites and for signing in another device: which server, what kind of
+          code and when it expires. A request to sign in an Apple TV or other device also carries that
+          device's name and model, and the name of the person it's for if one was entered.</li>
+        </ul>
+        <p>When an app looks up a server or a code, the directory sees your device's IP address in order to
+        answer. We use it only in memory, briefly, to limit abuse, and don't keep logs of these requests.</p>
+
+        <h2>The Lumierix Pass</h2>
+        <p>The Lumierix Pass is a subscription bought through Apple's App Store. Apple handles the payment; we
+        never see your name, email address or payment details. We receive from Apple the subscription's product,
+        transaction ID, dates and status, linked to a random owner ID made for your server. The directory keeps
+        which servers use each Pass.</p>
+        <p>To count the people using a Pass, each server sends the directory a list of the people active on it
+        in the last 30 days as one-way hashes, with no names or other details. We use them only to count people
+        against the Pass's limit.</p>
+
+        <h2>How long we keep it</h2>
+        <ul>
+          <li>Codes are deleted when they expire (minutes to days).</li>
+          <li>A server that hasn't contacted the directory for 30 days loses its DNS name; after 180 days the
+          directory forgets it.</li>
+          <li>Pass records are kept while the subscription is in use and as long as needed afterwards for our
+          records.</li>
+        </ul>
+
+        <h2>This website</h2>
+        <p>This website sets no cookies and uses no analytics. It's hosted by GitHub Pages, which may log
+        visitors' IP addresses for security, as described in GitHub's privacy statement.</p>
+
+        <h2>Children</h2>
+        <p>Lumierix isn't directed at children under 13, and we don't knowingly collect personal information
+        from them.</p>
+
+        <h2>Your choices</h2>
+        <p>A server only uses the directory when its administrator turns on Remote Access or uses a Pass;
+        turning Remote Access off removes its DNS name. To have a server's records removed from the directory,
+        or with any question about privacy, email us with the server's ID.</p>
+
+        <h2>Changes</h2>
+        <p>If this policy changes, we'll update this page and the date at the top.</p>
+
+        <div class="contact">
+          Questions? <a href="mailto:support@lumierix.net">support@lumierix.net</a>
+        </div>
+      </div>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <span>&copy; 2026 Ronet Software LLC</span>
+    <nav aria-label="Footer">
+      <a href="/privacy/">Privacy</a>
+      <a href="/support/">Support</a>
+      <a href="/terms/">Terms</a>
+    </nav>
+  </footer>
+</body>
+</html>
