@@ -205,3 +205,18 @@ main { flex: 1; width: 100%; }
 @media (prefers-reduced-transparency: reduce) {
   .card { background: rgba(18, 16, 44, 0.94); -webkit-backdrop-filter: none; backdrop-filter: none; }
 }
+
+/* lumierix.net/watch */
+.watch #servers { display: grid; gap: 0.75rem; margin-top: 1.25rem; }
+.watch-server { display: flex; gap: 0.75rem; align-items: center; }
+.watch-server button { font: inherit; border-radius: 14px; cursor: pointer; }
+.watch-open {
+  flex: 1; text-align: left; padding: 0.9rem 1.2rem; color: var(--ink); font-weight: 600;
+  background: rgba(255, 255, 255, 0.06); border: 1px solid var(--line);
+}
+.watch-open:hover { background: rgba(242, 200, 148, 0.12); }
+.watch-remove { padding: 0.9rem 1rem; color: var(--faint); background: none; border: 1px solid rgba(255, 255, 255, 0.08); }
+.watch-remove:hover { color: var(--ink); }
+.watch button:focus-visible { outline: 2px solid var(--warm); outline-offset: 3px; }
+.watch-links { margin: 0; }
+.watch code { font-size: 0.95em; }

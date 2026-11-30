@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Watch · Lumierix</title>
+  <meta name="description" content="Open your Lumierix server's web player, at home or away.">
+  <meta name="theme-color" content="#0c0f2a">
+  <meta name="referrer" content="no-referrer">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="/assets/favicon-64.png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/site.css">
+  <script type="module" src="/assets/watch.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/"><img src="/assets/icon.png" alt="" width="36" height="36">Lumierix</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="/privacy/">Privacy</a>
+      <a href="/support/">Support</a>
+      <a href="/terms/">Terms</a>
+    </nav>
+  </header>
+  <main>
+    <article class="page">
+      <div class="card watch" id="watch">
+        <h1>Watch</h1>
+        <p class="note" id="status">Looking for your servers…</p>
+        <noscript><p>This page needs JavaScript to find your server.</p></noscript>
+        <div id="servers"></div>
+        <div id="help" hidden>
+          <h2>Add a server</h2>
+          <p>Open your server's web player, then <strong>Settings › Server › One Bookmark, Home and
+          Away</strong>. That brings you here with the server added. Bookmark this page: it opens the
+          server securely at home, and away from home when the server has Remote Access.</p>
+          <p class="note">This needs the server's secure web player or Remote Access (part of the
+          Lumierix Pass). Without them, open the player at the server's own address, such as
+          <code>http://192.168.1.20:8000</code>.</p>
+        </div>
+      </div>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <span>&copy; 2026 Ronet Software LLC</span>
+    <nav aria-label="Footer">
+      <a href="/privacy/">Privacy</a>
+      <a href="/support/">Support</a>
+      <a href="/terms/">Terms</a>
+    </nav>
+  </footer>
+</body>
+</html>
