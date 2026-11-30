@@ -123,12 +123,31 @@ function draw(links = []) {
   if (!list.length) $('status').textContent = 'No servers added in this browser yet.';
 }
 
+/** Names come from the directory: fill in any that are missing or have changed. */
+async function refreshNames() {
+  let changed = false;
+  await Promise.all(load().map(async s => {
+    try {
+      const r = await timed(`${DIRECTORY}/v1/servers/${s.id}`, 6000);
+      if (!r.ok) return;
+      const rec = await r.json();
+      if (rec.name && rec.name !== s.name) { remember({ id: s.id, name: rec.name }); changed = true; }
+    } catch { /* offline: keep what we have */ }
+  }));
+  if (changed) {
+    const status = $('status').textContent;
+    draw();
+    if (status) $('status').textContent = status;
+  }
+}
+
 function start() {
   const m = location.hash.match(/^#add=([0-9a-fA-F-]{36})$/);
   if (m && ID.test(m[1].toLowerCase())) remember({ id: m[1].toLowerCase() });
   if (location.hash) history.replaceState(null, '', location.pathname);
   const list = load().sort((a, b) => (b.used || 0) - (a.used || 0));
   draw();
+  refreshNames();
   if (list.length === 1 || (m && list.length)) {
     open(m ? list.find(s => s.id === m[1].toLowerCase()) : list[0], true);
   } else if (list.length > 1) {
